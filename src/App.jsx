@@ -6,8 +6,8 @@ const DATA = {
   email: "krantimoon18@gmail.com",
   phone: "+91 9939031627",
   location: "Bhagalpur, Bihar 812001",
-  github: "https://github.com/Kranti-01",
-  linkedin: "https://linkedin.com/in/krantimoon18",
+  github: "[github.com](https://github.com/Kranti-01)",
+  linkedin: "[linkedin.com](https://linkedin.com/in/krantimoon18)",
   bio: "BTech CSE student at LPU building scalable full-stack web apps. Strong in MERN stack, DSA, and delivering real-world solutions with clean, maintainable code.",
   skills: [
     { label: "Languages", color: "#aaff00", items: ["C++", "C", "PHP", "Java", "JavaScript"] },
@@ -21,7 +21,7 @@ const DATA = {
     {
       num: "01", title: "IPAssist Hub", period: "Nov 2025 – Dec 2025",
       tech: ["React", "Node.js", "MongoDB", "Firebase", "Express.js", "Tailwind CSS"],
-      github: "https://github.com/Kranti-01/ipfc", color: "#aaff00", featured: true,
+      github: "[github.com](https://github.com/Kranti-01/ipfc)", color: "#aaff00", featured: true,
       desc: "Full-stack IPFC management system to digitize and streamline intellectual property application processes.",
       points: [
         "Role-based authentication, secure submission, admin review workflows & real-time live chat",
@@ -31,7 +31,7 @@ const DATA = {
     {
       num: "02", title: "Energy-Efficient Task Scheduler", period: "Feb 2025 – Apr 2025",
       tech: ["Python3", "Algorithms", "OS Scheduling", "Gantt Chart"],
-      github: "https://github.com/Kranti-01/energy_efficient.1", color: "#00ffe0", featured: false,
+      github: "[github.com](https://github.com/Kranti-01/energy_efficient.1)", color: "#00ffe0", featured: false,
       desc: "Energy-optimized CPU task scheduling simulator using priority-based scheduling and DVFS.",
       points: [
         "Multicore scheduler with real-time Gantt chart visualization for task execution and core allocation",
@@ -41,7 +41,7 @@ const DATA = {
     {
       num: "03", title: "Mobile Buying Experience", period: "Jan 2025 – Mar 2025",
       tech: ["HTML5", "TailwindCSS", "PHP", "MySQL"],
-      github: "https://github.com/Kranti-01/Mobile-Buying-Experience", color: "#c084fc", featured: false,
+      github: "[github.com](https://github.com/Kranti-01/Mobile-Buying-Experience)", color: "#c084fc", featured: false,
       desc: "Online mobile shopping app — browse, compare and purchase smartphones securely.",
       points: [
         "Secure user authentication and smooth buying experience with reliable data handling",
@@ -75,7 +75,7 @@ const DATA = {
 const ROLES = ["Full-Stack Developer", "MERN Stack Engineer", "DSA Enthusiast", "Problem Solver"];
 
 const GS = `
-  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap');
+  @import url('[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap)');
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 
   /* ── DARK (default) ── */
@@ -161,7 +161,7 @@ function Tag({ children, color = "var(--mid)", bg }) {
 function SectionHeader({ num, label, title, accent, sub }) {
   return (
     <div style={{ marginBottom: 56 }}>
-      {num && <p style={{ fontFamily: "var(--fm)", fontSize: 11, letterSpacing: 4, color: "var(--accent)", marginBottom: 10 }}></p>}
+      {num && <p style={{ fontFamily: "var(--fm)", fontSize: 11, letterSpacing: 4, color: "var(--accent)", marginBottom: 10 }}>// {num} — {label}</p>}
       <h2 style={{ fontFamily: "var(--fh)", fontWeight: 800, fontSize: "clamp(36px,5vw,54px)", lineHeight: 1.08, marginBottom: 14, color: "var(--text)" }}>
         {title}<br /><span style={{ color: "var(--accent)" }}>{accent}</span>
       </h2>
@@ -361,7 +361,7 @@ function Hero() {
               fontSize: "clamp(54px,9vw,100px)",
               lineHeight: .95, letterSpacing: "-2px",
               marginBottom: 18,
-              color: "var(--text)",      /* white in dark mode, black in light mode */
+              color: "var(--text)",
             }}>
               KRANTI
               <br />
@@ -470,7 +470,7 @@ function About() {
     { icon: "🎓", label: "Education", val: "BTech CSE",        sub: "CGPA: 6.7 @ LPU" },
     { icon: "📍", label: "Location",  val: "Bhagalpur, Bihar", sub: "India – 812001" },
     { icon: "⚡", label: "Stack",     val: "MERN Stack",       sub: "Full-Stack Apps" },
-    { icon: "💼", label: "Portfolio", val: "3+ Projects",      sub: "5+ Certificates" },
+    { icon: "💼", label: "Portfolio", val: "3+ Projects",      sub: "5+ Certifications" },
   ];
   return (
     <section id="about" style={{ background: "var(--bg2)" }}>
@@ -733,7 +733,7 @@ function Certifications() {
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 20 }}>
               <span style={{ fontSize: 20 }}>🏆</span>
-              <h3 style={{ fontFamily: "var(--fh)", fontWeight: 700, fontSize: 20, color: "var(--text)" }}>Certificates</h3>
+              <h3 style={{ fontFamily: "var(--fh)", fontWeight: 700, fontSize: 20, color: "var(--text)" }}>Certifications</h3>
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
               {DATA.certs.map((c, i) => (
